@@ -35,4 +35,4 @@ Model juga dibandingkan dengan Random Baseline dan Popularity Baseline.
 Sistem menghasilkan **Top-5 rekomendasi Chess Opening** berdasarkan skor kecocokan pemain dengan opening, dengan mempertimbangkan warna bidak (putih atau hitam).
 
 ## Jenis Permasalahan
-**Link Prediction – Graph Neural Network (GNN)**
+**Node Prediction – Graph Neural Network (GNN)**
