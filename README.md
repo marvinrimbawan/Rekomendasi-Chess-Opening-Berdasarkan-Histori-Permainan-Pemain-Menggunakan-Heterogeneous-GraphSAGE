@@ -12,7 +12,7 @@ Model menggunakan pendekatan **Link Prediction** dengan tahapan:
 5. **Recommendation** – Menghitung skor kecocokan pemain dengan opening menggunakan Color-Aware Edge Scoring Decoder.
 
 ## Dataset
-Dataset diperoleh melalui proses scraping histori pertandingan dari Chess.com dan disimpan dalam format CSV (`games.csv`).
+Dataset diperoleh melalui proses scraping histori pertandingan dari Chess.com dan disimpan dalam format CSV (`games.csv`)dan (`games_player.csv`).
 
 ## Teknologi
 - Python
