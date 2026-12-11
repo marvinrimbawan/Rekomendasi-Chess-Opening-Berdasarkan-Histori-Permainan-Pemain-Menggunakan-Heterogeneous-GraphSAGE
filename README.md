@@ -12,7 +12,7 @@ Model menggunakan pendekatan **Link Prediction** dengan tahapan:
 5. **Recommendation** – Menghitung skor kecocokan pemain dengan opening menggunakan Color-Aware Edge Scoring Decoder.
 
 ## Dataset
-Dataset diperoleh melalui proses scraping histori pertandingan dari Chess.com dan disimpan dalam format CSV (`games.csv`) dan (`games_player.csv`).
+Dataset diperoleh melalui proses scraping histori pertandingan dari Chess.com dan disimpan dalam format CSV (`games.csv`) dan (`player_games.csv`).
 
 ## Teknologi
 - Python
@@ -35,4 +35,4 @@ Model juga dibandingkan dengan Random Baseline dan Popularity Baseline.
 Sistem menghasilkan **Top-5 rekomendasi Chess Opening** berdasarkan skor kecocokan pemain dengan opening, dengan mempertimbangkan warna bidak (putih atau hitam).
 
 ## Jenis Permasalahan
-**Node Prediction – Graph Neural Network (GNN)**
+**Link Prediction – Graph Neural Network (GNN)**
